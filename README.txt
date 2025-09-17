@@ -1,0 +1,1 @@
+A gui interface for connecting to another device on a network. Intended to be used as a user facing method of file transfer outside of command line (though currently a work in progress pending more testing). All testing so far has been with raspberry pis as the target device so mileage may vary. (Bulk of this is accomplished with a paramiko lib)
